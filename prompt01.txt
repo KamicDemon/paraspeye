@@ -1,0 +1,37 @@
+I'm building a bespoke offering for protecting the online reputation of a HNWI.
+
+Please help me think of a plan for this offering. I've done some brainstorming, which I'm sharing below, but I want your input on the overall strategy as well as your suggestions in how to implement this offering.
+
+We're still at the proposal stage for the client.
+
+My proposed plan is split into 4 stages:
+
+1. Data Gathering Stage:
+Here we gather data surrounding what the current narrative landscape surrounding the client is and try to quantify their "reputation" somehow. We also work with the client to define what kind of narrative they want to move towards.
+I'd like your suggestion(s) on how to quantify this reputation and how to evaluate progress towards the desired narrative.
+
+2. Deep Dive Stage:
+In this stage we examine in more detail the sources of information/commentary regarding the HNWI online.
+What: What is being said about this person? (both positive and negative) Is there a common narrative?
+Who: Who is publishing these stories? Specific news outlets? Specific journalists/researchers? Can we build profiles of these people/outlets to understand their motivations?
+Where: Where are these opinions being published, discussed, shared, etc.
+Why: What are the motivations behind the publishers of these narrative pieces? Are they connected to groups with conflicting interests or acting independently?
+
+3. Action:
+In this stage we begin shifting the narrative by:
+Generating Good PR: Publishing information beneficial to the client that moves the narrative in their desired direction
+Remove/Counter Bad Press: Reach out to sources of negative information to request its removal. This would take a "carrot or stick" approach, based on our perception of the source's motivation. If they can be persuaded to remove the information with some "tit for tat" that's great, otherwise we utilize data privacy laws or other means to try and forcefully take down unwanted information.
+Establish Monitoring: We establish the technical infrastructure needed to monitor the internet for news published regarding this individual, setting up specific alerts based on the narrative that they want to bulid and the common narratives surrounding them. This should include triage of information as well, complete with automated initial risk assessments. This is to be delivered continuously as a subscription to the client going forward. An operations pipeline for responding to new information also needs to be established in this stage.
+
+4. Long-term Operations:
+Going forward, we iterate on the actions taken in stage 3, responding to new information and regularly publishing good pr in tandem with a partner PR firm.
+
+Phases 1 and 2 are expected to take about one month total
+Phase 3 is expected to take another month
+Phase 4 is continuous.
+
+Please offer your insight into this approach and research companies offering similar services that we can compare our approach to.
+
+Please also make suggestions to improve the strategy as well as suggestions on how to build the operational infrastructure to support this offering long-term.
+
+Put your answers in documentation that's easy to read.
